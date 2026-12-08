@@ -1,0 +1,6 @@
+{
+  "name": "Zora Chat",
+  "description": "Real-time voice conversation AI assistant connecting to local Ollama with continuous speech recognition, barge-in interruption, and natural sentence-by-sentence speech synthesis.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
